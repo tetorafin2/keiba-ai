@@ -1,0 +1,9 @@
+streamlit>=1.38.0
+pandas>=2.0.0
+numpy>=1.24.0
+google-genai>=1.0.0
+
+# Phase 2（Kaggle等の過去データで機械学習モデルを学習させるときにコメント解除）
+# lightgbm>=4.0.0
+# scikit-learn>=1.4.0
+# shap>=0.45.0
