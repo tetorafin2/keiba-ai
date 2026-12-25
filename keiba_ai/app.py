@@ -56,7 +56,7 @@ with st.sidebar:
         type="password",
         help="Google AI Studio で無料発行したAPIキーを入力（環境変数 GEMINI_API_KEY でも可）",
     )
-    model_name = st.selectbox("使用モデル", ["gemini-2.5-flash", "gemini-2.5-pro"], index=0)
+    model_name = st.selectbox("使用モデル", ["gemini-3.5-flash-lite", "gemini-2.5-pro"], index=0)
 
     news_memo = st.text_area(
         "最新ニュース・追い切りメモ",
